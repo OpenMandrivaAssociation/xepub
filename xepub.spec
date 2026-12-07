@@ -1,5 +1,5 @@
 Name:		xepub
-Version:	1.0.6
+Version:	1.0.7
 Release:	1
 Summary:	EPUB reader for the Linux desktop
 License:        GPL-3+
@@ -46,5 +46,5 @@ EPUB reader for the Linux desktop
 %{_bindir}/xepub
 %{_datadir}/xepub
 %{_datadir}/glib-2.0/schemas/org.x.xepub.gschema.xml
-%{_datadir}/applications/xepub.desktop
+%{_datadir}/applications/org.x.Xepub.desktop
 %{_datadir}/icons/hicolor/scalable/apps/xepub.svg
